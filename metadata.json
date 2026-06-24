@@ -1,0 +1,6 @@
+{
+  "name": "Nino - Virgin Bar & Dessert",
+  "description": "Interactive multilingual digital menu, customer ordering system, real-time track and offline-sync, live inventory manager, and analytics dashboard for Nino - Virgin Bar & Dessert.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

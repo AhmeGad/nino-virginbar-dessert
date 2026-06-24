@@ -1,0 +1,80 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Android Adaptive Background Color -->
+  <rect width="102%" height="102%" x="-1%" y="-1%" fill="#000000" />
+  
+  <!-- Centered Nino Branded Logo Vector -->
+  <g transform="translate(56, 86)">
+    <!-- 1. NEON LIME-YELLOW CONTOUR SHADOW BACKING -->
+    <g id="neon_backing_contour">
+      <path 
+        d="M 160 142 C 145 142, 140 126, 146 112 C 149 100, 162 86, 172 82 L 176 78 C 176 78, 180 54, 176 44 C 172 32, 188 22, 204 24 C 218 26, 226 38, 220 54 L 224 78 C 224 78, 238 86, 252 104 C 260 118, 254 142, 240 142 Z" 
+        fill="#c6ff00" 
+        stroke="#c6ff00" 
+        strokeWidth="16" 
+        strokeLinejoin="round" 
+        strokeLinecap="round"
+      />
+      <text
+        x="200"
+        y="245"
+        fontFamily="'Arial Black', 'Impact', 'Inter', sans-serif"
+        fontWeight="950"
+        fontSize="118"
+        fill="#c6ff00"
+        stroke="#c6ff00"
+        strokeWidth="28"
+        strokeLinejoin="round"
+        strokeLinecap="round"
+        textAnchor="middle"
+        letterSpacing="-4"
+      >nino</text>
+    </g>
+
+    <!-- 2. CHUBBY MASCOT DRAWING -->
+    <g id="mascot_barista_vector">
+      <path d="M 152 106 L 168 106 L 164 125 L 148 116 Z" fill="#c6ff00" stroke="#000000" strokeWidth="4.5" strokeLinejoin="round" />
+      <path d="M 248 106 L 232 106 L 236 125 L 252 116 Z" fill="#c6ff00" stroke="#000000" strokeWidth="4.5" strokeLinejoin="round" />
+      <path d="M 164 125 C 160 135, 150 142, 148 116" fill="none" stroke="#000000" strokeWidth="4.5" strokeLinecap="round" />
+      <path d="M 148 116 C 144 116, 146 122, 151 128 C 158 136, 172 144, 172 144" fill="none" stroke="#000000" strokeWidth="4.5" strokeLinecap="round" />
+      <path d="M 236 125 C 240 135, 250 142, 252 116" fill="none" stroke="#000000" strokeWidth="4.5" strokeLinecap="round" />
+      <path d="M 252 116 C 256 116, 254 122, 249 128 C 242 136, 228 144, 228 144" fill="none" stroke="#000000" strokeWidth="4.5" strokeLinecap="round" />
+      <path d="M 148 116 L 165 125 L 172 144 L 165 144 L 152 128 Z" fill="#ffffff" />
+      <path d="M 252 116 L 235 125 L 228 144 L 235 144 L 248 128 Z" fill="#ffffff" />
+      <path d="M 172 100 L 228 100 L 222 144 L 178 144 Z" fill="#c6ff00" stroke="#000000" strokeWidth="4.5" strokeLinejoin="round" />
+      <path d="M 185 100 L 215 100 L 212 144 L 188 144 Z" fill="#000000" stroke="#000000" strokeWidth="4.5" strokeLinejoin="round" />
+      <path d="M 191 100 L 195 86 L 205 86 L 209 100" fill="none" stroke="#000000" strokeWidth="4.5" strokeLinejoin="round" />
+      <path d="M 195 86 L 195 78 L 205 78 L 205 86 Z" fill="#ffffff" stroke="#000000" strokeWidth="4.5" strokeLinejoin="round" />
+      <path d="M 192 68 L 192 76 C 192 82, 208 82, 208 76 L 208 68 Z" fill="#ffffff" stroke="#000000" strokeWidth="4.5" strokeLinejoin="round" />
+      <path d="M 188 66 C 182 50, 218 50, 212 66 C 206 68, 194 68, 188 66 Z" fill="#000000" stroke="#000000" strokeWidth="4.5" strokeLinejoin="round" />
+      <path d="M 198 52 C 195 45, 205 45, 202 52 Z" fill="#000000" stroke="#000000" strokeWidth="2.5" />
+    </g>
+
+    <!-- 3. ACTUAL "nino" BUBBLY BLACK TEXT -->
+    <text
+      x="200"
+      y="245"
+      fontFamily="'Arial Black', 'Impact', 'Inter', sans-serif"
+      fontWeight="1000"
+      fontSize="118"
+      fill="#000000"
+      stroke="#000000"
+      strokeWidth="6"
+      strokeLinejoin="round"
+      paintOrder="stroke fill"
+      textAnchor="middle"
+      letterSpacing="-4"
+    >nino</text>
+
+    <!-- 4. Sublabel "Virgin bar & dessert" -->
+    <text
+      x="200"
+      y="312"
+      fontFamily="'Outfit', 'Inter', 'Helvetica Neue', Arial, sans-serif"
+      fontWeight="500"
+      fontSize="24"
+      fill="#ffffff"
+      textAnchor="middle"
+      letterSpacing="1.2"
+    >Virgin bar &amp; dessert</text>
+  </g>
+</svg>
